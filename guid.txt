@@ -1,0 +1,7 @@
+npm install react-native-screens react-native-safe-area-context  --for navigation
+npm install @react-navigation/bottom-tabs ---for bottom navigatiion
+npm i react-native-vector-icons ---for icons
+npm install @react-navigation/stack for stack navigation means one click on item it goes to detail screens
+
+
+
